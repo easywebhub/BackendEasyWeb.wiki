@@ -4,6 +4,7 @@
 1. Mỗi API phải được mô tả trong file riêng
  - code sẽ phải bỏ trong code-highlight
  - comment đầy đủ phía sau //
+ - có thể sử dụng https://gist.github.com để lưu file
 2. cấu trúc cơ bản
  - API URL
  - (json) input
